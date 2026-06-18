@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QR Codes | Literary Biographies</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">L</span><span>Literary Biographies</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html">Authors</a>
+      <a href="qr.html">QR Codes</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">Printable Sharing Sheet</p>
+        <h1>QR Links</h1>
+        <p>Enter the final GitHub Pages website URL, generate the codes, then print this page or save it as a PDF.</p>
+      </div>
+    </section>
+
+    <section class="section qr-tools">
+      <form id="qr-form" class="input-row">
+        <input id="base-url" type="url" placeholder="https://username.github.io/repository/" aria-label="GitHub Pages base URL" required>
+        <button type="submit">Generate QR Codes</button>
+      </form>
+      <div class="qr-grid" id="qr-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">Tip: after hosting, use the exact GitHub Pages URL ending with a slash.</footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="assets/authors.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>
